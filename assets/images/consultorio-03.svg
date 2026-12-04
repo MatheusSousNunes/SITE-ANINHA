@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" role="img" aria-label="Espaço para foto dos materiais de atendimento">
+  <rect width="900" height="760" fill="#F3EBE4"/>
+  <rect x="140" y="150" width="280" height="360" rx="8" fill="#E7D3C8"/>
+  <rect x="250" y="210" width="280" height="360" rx="8" fill="#FBF7F3" stroke="#C17A62" stroke-opacity="0.6"/>
+  <circle cx="650" cy="220" r="54" fill="none" stroke="#A86550"/>
+  <text x="120" y="660" fill="#4A433E" font-family="Georgia, serif" font-size="36">Materiais</text>
+</svg>

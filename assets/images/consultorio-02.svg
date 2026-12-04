@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Espaço para foto de detalhe da decoração">
+  <rect width="1200" height="760" fill="#EFE4DA"/>
+  <circle cx="860" cy="250" r="160" fill="#E7C8BC"/>
+  <rect x="120" y="160" width="420" height="280" fill="none" stroke="#A86550" stroke-opacity="0.55"/>
+  <path d="M180 560h360" stroke="#C17A62"/>
+  <text x="120" y="660" fill="#4A433E" font-family="Georgia, serif" font-size="40">Detalhe da decoração</text>
+</svg>

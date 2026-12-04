@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="Espaço para foto da sala de atendimento">
+  <rect width="900" height="1200" fill="#E7D9CE"/>
+  <rect x="90" y="120" width="520" height="680" fill="#F7F1EB"/>
+  <rect x="140" y="180" width="300" height="420" fill="none" stroke="#C17A62" stroke-opacity="0.7"/>
+  <path d="M620 860c40-120 120-180 180-160" fill="none" stroke="#A86550" stroke-width="1.5"/>
+  <circle cx="250" cy="980" r="70" fill="none" stroke="#A86550" stroke-opacity="0.6"/>
+  <text x="80" y="1100" fill="#4A433E" font-family="Georgia, serif" font-size="36">Sala de atendimento</text>
+</svg>
